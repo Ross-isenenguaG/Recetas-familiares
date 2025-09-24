@@ -1,0 +1,98 @@
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffaf3;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: #0003C7;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+main {
+  padding: 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  color: #0003C7;
+}
+
+section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+}
+
+.receta {
+  flex: 1 1 45%;
+  text-align: justify;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.imagen {
+  width: 60vw;
+  height: 60vh;
+  height: auto;
+  border-radius: 12px;
+}
+
+.ima3 {
+  flex: 1 1 45%;
+  text-align: center;
+}
+article{
+  text-align: justify;
+}
+.article-text a,footer a {
+  display: inline-block;
+  background: #3D3DF2;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.article-text a:hover,
+footer a:hover {
+  background: #2E3BB3;
+}
+
+footer {
+  background: #03038C;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .receta, .ima3 {
+    flex: 1 1 100%;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+}

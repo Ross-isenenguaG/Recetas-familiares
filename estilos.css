@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+  background: #0003C7;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+section {
+  width: 65vw;
+  gap: 1rem;
+}
+
+section h2 {
+  color: #01038F;
+  margin-bottom: 1rem;
+}
+
+article {
+  justify-content: center;
+  align-items: center;   
+  text-align: center;     
+  gap: 1rem;
+  height: 38vh;
+  width: 55vw;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+article img {
+  border-radius: 10px;
+  margin: 0.5rem 0;
+  width: 25vw;
+  height: 23vh;
+  float: left;
+}
+
+.article-text {
+  flex: 1;
+}
+
+.article-text h3 {
+  margin-top: 0;
+  color: #264653;
+}
+
+.article-text p {
+  margin: 0.5rem 0 1rem 0;
+}
+
+.article-text a {
+  display: inline-block;
+  background: #4226ce;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+aside {
+  background: #C8C8E8;
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+aside h2 {
+  color: #264653;
+}
+
+aside img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-top: 1rem;
+}
+
+footer {
+  background: #0B0C59;
+  height: 10vh;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+@media screen and (max-width: 768px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  section {
+    width: 100%;
+  }
+
+  article {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  article img {
+    width: 80%;
+    height: auto;
+    float: none;
+    margin-bottom: 1rem;
+  }
+
+  .article-text {
+    text-align: center;
+  }
+
+  aside {
+    width: 100%;
+    margin-top: 2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+
+  .article-text a {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+  }
+
+  aside img {
+    width: 100px;
+    height: 100px;
+  }
+
+  footer {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+}
